@@ -1,8 +1,8 @@
-# Physics-Informed Periodic Neural Networks for Excitation Trajectory Optimization in Dynamic Identification
+# Physics-Guided Periodic Neural Networks for Excitation Trajectory Optimization in Dynamic Identification
 
-![PIPNN Trajectory](PIPNN_traj.gif)
+![PGPNN Trajectory](PGPNN_traj.gif)
 
-This repository contains the official implementation and experimental code for the paper **Physics-Informed Periodic Neural Networks for Excitation Trajectory Optimization in Dynamic Identification**, which proposes a PIPNN-based approach for excitation trajectory design in robotic manipulator dynamics identification.
+This repository contains the official implementation and experimental code for the paper **Physics-Guided  Periodic Neural Networks for Excitation Trajectory Optimization in Dynamic Identification**, which proposes a PGPNN-based approach for excitation trajectory design in robotic manipulator dynamics identification.
 
 ------
 
@@ -34,7 +34,7 @@ It is **strongly recommended** to install this project in *editable mode* so tha
 pip install -e .
 ```
 
-This is particularly useful when modifying the PIPNN model, excitation trajectory generation, or dynamics-related utilities.
+This is particularly useful when modifying the PGPNN model, excitation trajectory generation, or dynamics-related utilities.
 
 ------
 
@@ -46,10 +46,10 @@ The folder:
 pinn_excitation_traj/
 ```
 
-contains the **PIPNN (Physics-Informed Periodic Neural Network)** implementation. This is the **core package** of the repository and provides:
+contains the **PGPNN (Physics-Guided Periodic Neural Network)** implementation. This is the **core package** of the repository and provides:
 
-- PIPNN model definition
-- Physics-informed constraints
+- PGPNN model definition
+- Physics-Guided constraints
 - Excitation trajectory generation framework
 - Training and optimization utilities
 
@@ -67,7 +67,7 @@ example/train.ipynb
 
 serves as a **minimal working example** demonstrating how to:
 
-- Configure the PIPNN model
+- Configure the PGPNN model
 - Train an excitation trajectory
 - Run the full pipeline end-to-end
 
@@ -89,7 +89,7 @@ contains implementations of the **baseline methods** and **state-of-the-art comp
 - **An Analytical Approach for Dealing with Explicit Physical Constraints in Excitation Optimization Problems of Dynamic Identification** — a **state-of-the-art method published in IEEE Transactions on Robotics (TRO)**, with official code available at:
   https://github.com/HuangShifengHUST/AnaAp.PhyConst.ExcitOptimi.DynIDen/tree/master
 
-These implementations are provided to ensure **reproducibility and fair comparison** with the proposed PIPNN-based approach.
+These implementations are provided to ensure **reproducibility and fair comparison** with the proposed PGPNN-based approach.
 
 ------
 
@@ -117,7 +117,7 @@ This design allows the framework to be **easily extended to other robots**, prov
 
 If you find this work useful, please cite:
 
-> Physics-Informed Periodic Neural Networks for Excitation Trajectory Optimization in Dynamic Identification
+> Physics-Guided Periodic Neural Networks for Excitation Trajectory Optimization in Dynamic Identification
 
 BibTeX information will be provided after publication.
 
