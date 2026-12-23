@@ -93,7 +93,7 @@ for j = 1:dof
     % --- 终值约束 ---
     h_idx = h_idx + 1;  % q(tf)
     h(h_idx) = sum((alpha(j,:)./(k'*wf)) .* sin_term' - ...
-                   (beta(j,:)./(k'*wf)) .* cos_term') - delta(j);
+                   (beta(j,:)./(k'*wf)) .* cos_term') + delta(j);
     
     h_idx = h_idx + 1;  % dq(tf)
     h(h_idx) = sum(alpha(j,:) .* cos_term' + beta(j,:) .* sin_term');
